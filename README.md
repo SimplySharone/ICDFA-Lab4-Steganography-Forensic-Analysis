@@ -13,7 +13,7 @@ A practical digital forensic investigation covering steganography, hidden data d
 | Assessment | Practical Lab 4 |
 | Investigation date | 22 December 2026 |
 | Submission deadline | 23 December 2026, 11:59 PM WAT |
-| Environment | Kali Linux / [Confirm actual environment] |
+| Environment | Kali Linux |
 | Classification | Authorized educational exercise |
 | Report status | Pending insertion of practical evidence and verification of results |
 
